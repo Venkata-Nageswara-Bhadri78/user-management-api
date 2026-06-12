@@ -1,0 +1,41 @@
+# Compiled binaries
+main
+test_bin
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Database and Environment configurations
+.env
+.env.*
+!*.example
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# Go Test coverage files
+*.out
+*.prof
+
+# User requested testing and setup guides to ignore
+TEST.md
+test.md
+new_init.md
